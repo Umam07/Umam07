@@ -17,5 +17,9 @@
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 6, 2026: assigned pull request [#2](https://github.com/Umam07/Nyekrip/pull/2) in [Umam07/Nyekrip](https://github.com/Umam07/Nyekrip).
+- Dec 6, 2026: opened pull request [#2](https://github.com/Umam07/Nyekrip/pull/2) in [Umam07/Nyekrip](https://github.com/Umam07/Nyekrip).
+- Dec 6, 2026: assigned pull request [#1](https://github.com/Umam07/Nyekrip/pull/1) in [Umam07/Nyekrip](https://github.com/Umam07/Nyekrip).
+- Dec 6, 2026: opened pull request [#1](https://github.com/Umam07/Nyekrip/pull/1) in [Umam07/Nyekrip](https://github.com/Umam07/Nyekrip).
 - Nov 26, 2026: pushed 1 commit to [Umam07/Portofolio-Baru](https://github.com/Umam07/Portofolio-Baru).
 <!-- AUTO:ACTIVITY:END -->
